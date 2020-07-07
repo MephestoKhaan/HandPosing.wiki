@@ -35,4 +35,5 @@ Unchecked (default) behaves like if it became a hand's child (although it does n
 If checked the hand moves to the snapping point, grabs and then moves back to its tracked position.
 Unchecked the hand stays in the snap position after grabbing, it might be offset from the tracked one.
 
+![ezgif-6-06718a4d47e3](https://user-images.githubusercontent.com/4976810/86814734-18a57700-c082-11ea-934d-642b4d43c105.gif)
 
