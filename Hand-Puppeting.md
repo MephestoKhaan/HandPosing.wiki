@@ -23,6 +23,8 @@ The Grip point inside of the hand. This is *very* important as all the poses are
 ### Tracked Hand Offset
 Indicates the transform for the base position and rotation of the hand. Most times hand-tracking data and the rigged hand won't even be aligned at the wrist, so specify here the offset position and rotation in order to align the mesh to the tracking data origin (usually id `Hand_Start`).
 
+![ezgif-6-5280dac0ea99](https://user-images.githubusercontent.com/4976810/86817584-7edfc900-c085-11ea-9845-572dc6f4b843.gif)
+
 ### Bone Maps
 
 This indicates which hand-tracking ids drive which transforms on the rig. Most rigged hands will have *less* joints than the tracking data, so it is important to decide which ones to transform. Also in some rigs the joints won't be pointing in the same direction of the data, this is where the `Rotation Offset` comes handy. 
