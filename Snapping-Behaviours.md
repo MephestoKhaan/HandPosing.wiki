@@ -1,0 +1,38 @@
+Once the snap poses are stored the tool uses the `Grabber`, `Grabbable` and `Snappable Object`.
+
+## Grabbing Code
+Both `Grabber` and `Grabbable` are heavily based on the Oculus equivalents `OVRGrabber` and `OVRGrabbable`, as the aim of this tool is not to offer a lot of advanced grabbing solutions. 
+
+It is possible to modify the code of these two scripts, bearing in mind:
+
+Modify the `usings` in the scripts to use the created ones.
+```
+using Grabber = Interaction.Grabber;
+using Grabbable = Interaction.Grabbable;
+```
+
+The `Grabber` must implement the callbacks
+```
+        public Action<Grabbable> OnGrabStarted;
+        public Action<Grabbable, float> OnGrabAttemp;
+        public Action<Grabbable> OnGrabEnded;
+```
+
+In the `Grabbable`, avoid parenting the object to the hand, use offsets (as implemented) instead.
+
+## Grabbing behaviours
+
+Grabbing behaviours are specified in each `Grabbable`. These should typically have a rigidbody and colliders to detect the collisions. 
+
+### CanMove
+Indicates that the grabbable can move or stays completely in place. Uncheck it for elements that do not move (like hand rails).
+
+### Physics Move
+If checked uses the rigidbody for movement, enable it for elements that need to update their physics while moving. 
+Unchecked (default) behaves like if it became a hand's child (although it does not move in the hierarchy, see above).
+
+### Hand Snaps Back
+If checked the hand moves to the snapping point, grabs and then moves back to its tracked position.
+Unchecked the hand stays in the snap position after grabbing, it might be offset from the tracked one.
+
+
