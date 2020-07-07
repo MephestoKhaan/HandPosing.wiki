@@ -35,8 +35,17 @@ For each *unique* object:
 2. Assign the `GhostHands HandProvider` to the `SnapableObject`. (Or another with the correct mappings if you have created a new one).
 3. Hit **PLAY**!
 4. Pose one hand around the object in the air, as if you are holding it, in the desired pose, and press the `Record Key` (`Space` by default). A new `GhostHand` should appear in exactly that position.
+
+![ezgif-6-a0f30f3f5470](https://user-images.githubusercontent.com/4976810/86815186-a97c5280-c082-11ea-9df2-8c45a28f06e7.gif)
+
 5. **If you need to fine tune the pose** In the *Scene Tab*, edit the `GhostHand` bones manually.
+
+![ezgif-6-d08ec079cc8d](https://user-images.githubusercontent.com/4976810/86815623-260f3100-c083-11ea-83e0-cc5fff64ffeb.gif)
+
 6. **If you you want the pose to work along a surface** Edit the `SnapPoseVolume` (see next section for clarifications).
+
+![ezgif-6-7f9c67d92d21](https://user-images.githubusercontent.com/4976810/86815350-d9c3f100-c082-11ea-9c18-7753efd19780.gif)
+
 7. **If you have many similar poses** Just Copy/Paste the Ghost several times and Rotate it (Using the *Ctrl* key for snap rotations might be useful here). You might need to store/reload the poses if you want their *cylinder surface* to be different in respect to the `ghost`.
 8. Press **Store Poses** in the `Snapable Object`. This will take all the activated `Ghosts` under the Object and store them to the `Volumetric Poses Collection`. 
 9. Done!
