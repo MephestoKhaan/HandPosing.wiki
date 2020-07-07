@@ -76,6 +76,9 @@ If *true* the hand can also grab the volume rotated 180 degrees (respect the axi
 ### Max Distance
 This indicates the maximum distance in meters at which the score of a pose will drop to 0 (and hence not be pick). 
 If an object requires a single pose, for example grabbing a sword *always* by the handle. The distance could be bigger than the sword itself so when grabbing it from the blade the hand always moves to the handle.
+
+![ezgif-6-86c0334fb670](https://user-images.githubusercontent.com/4976810/86817594-81422300-c085-11ea-86bd-371937a52cab.gif)
+
 Note that when scoring a pose not just the distance comes into play but also the rotation.
 
 
