@@ -31,6 +31,8 @@ Indicates that the grabbable can move or stays completely in place. Uncheck it f
 If checked uses the rigidbody for movement, enable it for elements that need to update their physics while moving. 
 Unchecked (default) behaves like if it became a hand's child (although it does not move in the hierarchy, see above).
 
+![ezgif-6-5d2d16c23678](https://user-images.githubusercontent.com/4976810/86817570-7be4d880-c085-11ea-98b8-e0b776a4cefd.gif)
+
 ### Hand Snaps Back
 If checked the hand moves to the snapping point, grabs and then moves back to its tracked position.
 Unchecked the hand stays in the snap position after grabbing, it might be offset from the tracked one.
