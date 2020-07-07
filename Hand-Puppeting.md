@@ -1,0 +1,28 @@
+Hands can be either controlled by a Controller or a OVRSkeleton (Oculus hand-tracking data).
+
+# RiggedHand.cs
+
+This is entirely based in the `Hand.cs` from the Oculus examples. It reads data from the controller and applies animations to the rigged hand.
+Note: the `defaultGrabPose` here is something from Oculus and it is not related to the `HandSnapPose` this tool implements.
+
+# HandPuppet.cs 
+
+This is used to indicate the mappings between hand-tracking data and the Mesh. 
+
+Best way to populate this is to enable the `OVRSkeletonRenderer` in the `OVRHandPrefab` and move/rotate the rigged hand around until things align. Using `SkeletonAxisDrawer` is also interesting to show the orientation of the axis for the joints.
+
+### Tracked Hand
+Points to the hand `OVRSkeleton` from which to take the data.
+
+### Hand Anchor
+Typically points to the `OVRCameraRig` `HandAnchor`. This is used to transform coordinates of the grip.
+
+### Grip Point
+The Grip point inside of the hand. This is *very* important as all the poses are stored using this point as the reference.
+
+### Tracked Hand Offset
+Indicates the transform for the base position and rotation of the hand. Most times hand-tracking data and the rigged hand won't even be aligned at the wrist, so specify here the offset position and rotation in order to align the mesh to the tracking data origin (usually id `Hand_Start`).
+
+### Bone Maps
+
+This indicates which hand-tracking ids drive which transforms on the rig. Most rigged hands will have *less* joints than the tracking data, so it is important to decide which ones to transform. Also in some rigs the joints won't be pointing in the same direction of the data, this is where the `Rotation Offset` comes handy. 
