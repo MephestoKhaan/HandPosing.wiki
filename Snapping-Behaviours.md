@@ -48,3 +48,11 @@ Unchecked the hand stays in the snap position after grabbing, it might be offset
 
 ![ezgif-6-06718a4d47e3](https://user-images.githubusercontent.com/4976810/86814734-18a57700-c082-11ea-934d-642b4d43c105.gif)
 
+### Hand Sliding
+
+The can can slide in the surface while grabbing the object. This allows for example having a hand rotate around a lever while it is being pushed, or pushing a physical object against a surface and sliding the hand in the push direction instead of a firm grasp.
+
+The `Slide Threshold` indicates when the grasp will start sliding, a value of 1 will always slide, a value of 0 will never slide, 0.5 will slide only when the user lets go the grasp half-way.
+
+![ezgif-6-8aa17cc28be5](https://user-images.githubusercontent.com/4976810/97859536-0ae6c200-1d01-11eb-8c3c-902286489ba7.gif)
+
