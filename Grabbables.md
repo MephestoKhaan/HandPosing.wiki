@@ -11,4 +11,10 @@ This is the simplest grabbable, it will attach itself to the hand following the 
 
 This grabbable attaches itself to the hand using a Joint. By default it will use a `FixedJoint` but it is possible to create any type of joint in the editor and set it as the `Custom Joint` variable, the grabbable will make sure to destroy and replicate such joint every time the *GrabBegins*. This is specially handy for grabbing objects with constraints, such as levers, or some weight like a heavy sword.
 
-The `PyysicsGrabbable` is specially interesting in pair with the *Hand Sliding* feature described in [Snapping Behaviours](https://github.com/MephestoKhaan/HandPosing/wiki/Snapping-Behaviours)
+Good practices for joints:
+- If you are using Joints to keep your object connected to other rigidbodies: make sure `pre-processor` is enabled in the Joint. This helps with stability when grabbing with a different Joint.
+- In the grabbable joint, set as `Free` (using configurable joints) all the axis for translation and rotation that are not required.
+
+
+The `PhysicsGrabbable` is specially interesting in pair with the *Hand Sliding* feature described in [Snapping Behaviours](https://github.com/MephestoKhaan/HandPosing/wiki/Snapping-Behaviours)
+
