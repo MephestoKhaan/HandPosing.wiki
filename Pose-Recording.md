@@ -53,6 +53,20 @@ For each *unique* object:
 
 10. Remove the`GhostHandsProvider` if you don't want the poses to appear every time the Object is loaded.
 
+
+# Recording poses WITHOUT hand tracking
+
+In the case that no handtracking is available. It is possible to manually generate and store the poses. There is also no need to do this in Play mode or store the poses to a `ScriptableObject` (as this is just for the poses to "survive" between Play and Edit modes.
+
+1. Place as many children to the `Snappable` as grip point you want. Attach a `SnapPoint.cs` to each of these children and set the `RelativeTo` to the `Snappable transform`.
+2. Link all the snap points to the `Snappable.Snap Points`.
+
+Optional:
+3. To help placing the snap points, add a GhostPrefab under the `SnapPoint` and link it in the `SnapPoint.Ghost`. The grip of the ghost should align with the `SnapPoint` by itself.
+4. Move the fingers of the ghost (instead of manually tweaking the `SnapPoint.Data`, and move the `SnapPoint` around (**not just the ghost!**) until you are satisfied. Then you can simply remove the ghost (or leave it for reference).
+5, You can also add SnapSurfaces at this point.
+
+
 # Notes on the Ghost/SnapSurface
  
 SnapSurfaces refers to the surface along which the **Grip Transform** of a hand can snap. If none is provided, the hand will snap to exactly the recorded position and rotation. But you can add different snap surfaces to the `SnapPoint`:
