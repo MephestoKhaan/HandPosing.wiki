@@ -1,6 +1,22 @@
-In the current code: `Grabber.cs` is the script added to the hand itself that informs the objects that they are going to be grabbed or released, while `Grabbable.cs` takes care of the logic to follow the hand.
+`BaseGrabber.cs` is the script added to the hand itself that informs the objects that they are going to be grabbed, released or moved, while `Grabbable.cs` takes care of the logic to follow the hand.
 
-The code contains two sample grabbables that can be used directly in your project. But soon we will create a compatibility layer so any external grabber can work with the system.
+## Grabber 
+
+The Grabber-Grabbable pair is mostly agnostic from the rest of the snapping code. For a custom implementation, one could inherit from `BaseGrabber`, but the only real requisite is that your grabber implements the interface `IGrabNotifier`.
+
+## IGrabNotifier
+
+This interface is the only connection between the snapping system and the grabber-grabbable. It comprehends some `Actions` indicating the current state of the grab, as well as some methods to indicate how close it is to a grabbable. Check the implementation in `BaseGrabber` to study how to use it.
+
+
+### BaseGrabber.cs
+
+This is an `abstract` class, which means you will need to inherit from it and implement the relevant methods in order for the grabber to be able to receive data from your current VR SDK.  The script `GrabbedHybridOVR.cs` provided is an example of this, using Oculus SDK to grab objects with either a controller or a hand, follow it as an example should you want to provide a grabber that works with SteamVR for example.
+
+
+
+## Grabbables 
+The code contains two sample grabbable that can be used directly in your project, but you could implement your own (together with an implementation for the Grabber):
 
 
 ### Grabbable.cs
