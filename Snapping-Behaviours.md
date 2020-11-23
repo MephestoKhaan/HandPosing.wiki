@@ -1,6 +1,6 @@
-Once the snap poses are stored the tool uses the `Grabber`, `Grabbable`, `Snapping Hand` and `Snappable Object`.
+Once the snap poses are stored the tool uses the `BaseGrabber`, `Grabbable`, `Snapper` and `Snappable`.
 
-When starting to grab an object, the `SnappingHand` will try to find the pose with the best score (position and rotation) and snap to that.
+When starting to grab an object, the `Snapper` will try to find the pose with the best score (position and rotation) and snap to that.
 
 ![ezgif-6-1ebc818a5ae2](https://user-images.githubusercontent.com/4976810/86817608-856e4080-c085-11ea-8210-d280904f5d00.gif)
 
@@ -10,17 +10,11 @@ If none is found, it will do the usual "on air" grab, but snap poses can specify
 
 
 ## Grabbing Code
-Both `Grabber` and `Grabbable` are heavily based on the Oculus equivalents `OVRGrabber` and `OVRGrabbable`, as the aim of this tool is not to offer a lot of advanced grabbing solutions. 
+Both `BaseGrabber` and `Grabbable` are heavily based on the Oculus equivalents `OVRGrabber` and `OVRGrabbable`, as the aim of this tool is not to offer a lot of advanced grabbing solutions. 
 
 It is possible to modify the code of these two scripts, bearing in mind:
 
-Modify the `usings` in the scripts to use the created ones.
-```
-using Grabber = Interaction.Grabber;
-using Grabbable = Interaction.Grabbable;
-```
-
-The `Grabber` must implement the callbacks
+The `Grabber` must implement IGragNotifier
 ```
         public Action<Grabbable> OnGrabStarted;
         public Action<Grabbable, float> OnGrabAttemp;
