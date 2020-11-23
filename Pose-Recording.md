@@ -53,7 +53,7 @@ For each *unique* object:
 
 10. Remove the`GhostHandsProvider` if you don't want the poses to appear every time the Object is loaded.
 
-##Notes on the Ghost/SnapSurface
+# Notes on the Ghost/SnapSurface
  
 SnapSurfaces refers to the surface along which the **Grip Transform** of a hand can snap. If none is provided, the hand will snap to exactly the recorded position and rotation. But you can add different snap surfaces to the `SnapPoint`:
 
@@ -101,7 +101,7 @@ Use the gizmos in the scene view to adjust the rectangle, so it goes around the 
 ### Offset Arrows
 Use the arrows to indicate how much of the side of the rectangle is actually a valid snap point. This is useful to 
 
-## Common options
+# Common options
 
 ### Hand Can Invert
 If *true* the hand can also grab the volume rotated 180 degrees (respect the axis from the grip to the cylinder centre). This works specially well for grabs *along* the surface of the cylinder like when grabbing a bottle, not so much (at the moment) for grabbing edges.
