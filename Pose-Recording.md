@@ -59,10 +59,18 @@ For each *unique* object:
 In the case that no handtracking is available. It is possible to manually generate and store the poses. There is also no need to do this in Play mode or store the poses to a `ScriptableObject` (as this is just for the poses to "survive" between Play and Edit modes.
 
 1. Place as many children to the `Snappable` as grip point you want. Attach a `SnapPoint.cs` to each of these children and set the `RelativeTo` to the `Snappable transform`.
+
+![ezgif-4-bad593b711a1](https://user-images.githubusercontent.com/4976810/99968478-75879c80-2d99-11eb-8d85-3f6257582ebc.gif)
+
 2. Link all the snap points to the `Snappable.Snap Points`.
+
+![ezgif-4-42bd880d6697](https://user-images.githubusercontent.com/4976810/99968449-6e608e80-2d99-11eb-9ac7-585721a74b6a.gif)
 
 Optional:
 3. To help placing the snap points, add a GhostPrefab under the `SnapPoint` and link it in the `SnapPoint.Ghost`. The grip of the ghost should align with the `SnapPoint` by itself.
+
+![ezgif-4-fe44f202ae45](https://user-images.githubusercontent.com/4976810/99968430-67d21700-2d99-11eb-85ed-15b683bfe916.gif)
+
 4. Move the fingers of the ghost (instead of manually tweaking the `SnapPoint.Data`, and move the `SnapPoint` around (**not just the ghost!**) until you are satisfied. Then you can simply remove the ghost (or leave it for reference).
 5, You can also add SnapSurfaces at this point.
 
