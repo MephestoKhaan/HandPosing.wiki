@@ -48,8 +48,9 @@ For each *unique* object:
 ![ezgif-6-7f9c67d92d21](https://user-images.githubusercontent.com/4976810/86815350-d9c3f100-c082-11ea-9c18-7753efd19780.gif)
 
 7. **If you have many similar poses** Just Copy/Paste the Ghost several times and Rotate it (Using the *Ctrl* key for snap rotations might be useful here). 
-8. Press **Store Poses** in the `Snappable`. This will take all the activated `Ghosts` under the Object and store them to the `Snap Poses Collection`. 
-9. Done!
+8. Press **Store Poses** in the `Snappable`. This will take all the activated `Ghosts` under the Object and store them to the `Snap Poses Collection`. You can actually do this step as soon as step *4*, and load the Poses in Edit mode to continue editing.
+
+10. Done!
 
 10. Remove the`GhostHandsProvider` if you don't want the poses to appear every time the Object is loaded.
 
