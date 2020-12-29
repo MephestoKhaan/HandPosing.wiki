@@ -50,3 +50,17 @@ The `Slide Threshold` indicates when the grasp will start sliding, a value of 1 
 
 ![ezgif-6-8aa17cc28be5](https://user-images.githubusercontent.com/4976810/97859536-0ae6c200-1d01-11eb-8c3c-902286489ba7.gif)
 
+
+### Max Distance
+This indicates the maximum distance in meters at which the score of a pose will drop to 0 (and hence not be pick). 
+If an object requires a single pose, for example grabbing a sword *always* by the handle. The distance could be bigger than the sword itself so when grabbing it from the blade the hand always moves to the handle.
+
+![ezgif-6-86c0334fb670](https://user-images.githubusercontent.com/4976810/86817594-81422300-c085-11ea-86bd-371937a52cab.gif)
+
+### Position Rotation Weight
+When scoring a pose, the nearest snap pose position and rotation are considered. This slider sets the ratio on what to give preference.
+A value of `0.5` will find the mid-point between the closest pose and the one with the least rotation required.
+A value of 0 will return the nearest pose. Lean towards this number when the objects are very big.
+A value of 1 will return the pose with the least rotation needed. Lean towards this number when the objects have a lot of different angles (a complete cylinder or a sphere) and it is small enough.
+
+
