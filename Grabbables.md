@@ -29,9 +29,10 @@ This grabbable attaches itself to the hand using a Joint. By default it will use
 
 Good practices for joints:
 - If you are using Joints to keep your object connected to other rigidbodies: make sure `pre-processing` is enabled in the Joint. This helps with stability when grabbing with a different Joint. 
-- On the other hand, disable `pre-processing` in the `Custom Joint` used to attach the object to the hand.
+- It is usually better to use `Configurable Joints` over `Hinge Joints`. When using the former, enabling reprojection might ensure the objects do not go to undesired poses.
+- If the object is attached to the world with a Joint *and* you are grabbing it with a `Custom Joint`, *disable* `pre-processing` in the `Custom Joint` so it does not "fight" with the world one over the final pose.
 - The `Custom Joint` should be in a disabled GameObject (or even a Prefab). It is used just for reference and should not affect the real world.
-- In the grabbable joint, set as `Free` (using configurable joints) all the axis for translation and rotation that are not required.
+- In the `Custom Joint`, set as `Free` (using configurable joints) all the axis for translation and rotation that are not required. For example if you are creating a Lever that just moves forwards in local X, set as Lock just the X translation and free everything else.
 
 
 The `PhysicsGrabbable` is specially interesting in pair with the *Hand Sliding* feature described in [Snapping Behaviours](https://github.com/MephestoKhaan/HandPosing/wiki/Snapping-Behaviours)
