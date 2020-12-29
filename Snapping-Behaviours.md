@@ -32,15 +32,19 @@ Indicates that the grabbable cannot move and stays completely in place. Check it
 
 ![ezgif-6-5d2d16c23678](https://user-images.githubusercontent.com/4976810/86817570-7be4d880-c085-11ea-98b8-e0b776a4cefd.gif)
 
-### Hand Snaps Back
+## Snapping behaviours
+
+Some behaviours can be specific per `SnapPoint` and are defined there.
+
+### naps Back
 If checked the hand moves to the snapping point, grabs and then moves back to its tracked position.
 Unchecked the hand stays in the snap position after grabbing, it might be offset from the tracked one.
 
 ![ezgif-6-06718a4d47e3](https://user-images.githubusercontent.com/4976810/86814734-18a57700-c082-11ea-934d-642b4d43c105.gif)
 
-### Hand Sliding
+### Slide Thresold
 
-The can can slide in the surface while grabbing the object. This allows for example having a hand rotate around a lever while it is being pushed, or pushing a physical object against a surface and sliding the hand in the push direction instead of a firm grasp.
+The hand can slide in the surface while grabbing the object at this surface. This allows for example having a hand rotate around a lever while it is being pushed, or pushing a physical object against a surface and sliding the hand in the push direction instead of a firm grasp.
 
 The `Slide Threshold` indicates when the grasp will start sliding, a value of 1 will always slide, a value of 0 will never slide, 0.5 will slide only when the user lets go the grasp half-way.
 
