@@ -25,10 +25,12 @@ This is the simplest grabbable, it will attach itself to the hand following the 
 
 ### PhysicsGrabbable.cs
 
-This grabbable attaches itself to the hand using a Joint. By default it will use a `FixedJoint` but it is possible to create any type of joint in the editor and set it as the `Custom Joint` variable, the grabbable will make sure to destroy and replicate such joint every time the *GrabBegins*. This is specially handy for grabbing objects with constraints, such as levers, or some weight like a heavy sword.
+This grabbable attaches itself to the hand using a Joint. By default it will use a `FixedJoint` but it is possible to create any type of joint in the editor and set it as the `Custom Joint` variable, the grabbable will make sure to replicate such joint every time the *GrabBegins*. This is specially handy for grabbing objects with constraints, such as levers, or some weight like a heavy sword.
 
 Good practices for joints:
-- If you are using Joints to keep your object connected to other rigidbodies: make sure `pre-processor` is enabled in the Joint. This helps with stability when grabbing with a different Joint.
+- If you are using Joints to keep your object connected to other rigidbodies: make sure `pre-processing` is enabled in the Joint. This helps with stability when grabbing with a different Joint. 
+- On the other hand, disable `pre-processing` in the `Custom Joint` used to attach the object to the hand.
+- The `Custom Joint` should be in a disabled GameObject (or even a Prefab). It is used just for reference and should not affect the real world.
 - In the grabbable joint, set as `Free` (using configurable joints) all the axis for translation and rotation that are not required.
 
 
