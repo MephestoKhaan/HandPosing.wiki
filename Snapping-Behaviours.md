@@ -27,12 +27,8 @@ In the `Grabbable`, avoid parenting the object to the hand, use offsets (as impl
 
 Grabbing behaviours are specified in each `Grabbable`. These should typically have a rigidbody and colliders to detect the collisions. 
 
-### CanMove
-Indicates that the grabbable can move or stays completely in place. Uncheck it for elements that do not move (like hand rails).
-
-### Physics Move
-If checked uses the rigidbody for movement, enable it for elements that need to update their physics while moving. 
-Unchecked (default) behaves like if it became a hand's child (although it does not move in the hierarchy, see above).
+### Unmovable
+Indicates that the grabbable cannot move and stays completely in place. Check it for elements that do not move (like handrails).
 
 ![ezgif-6-5d2d16c23678](https://user-images.githubusercontent.com/4976810/86817570-7be4d880-c085-11ea-98b8-e0b776a4cefd.gif)
 
