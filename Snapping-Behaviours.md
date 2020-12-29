@@ -30,8 +30,6 @@ Grabbing behaviours are specified in each `Grabbable`. These should typically ha
 ### Unmovable
 Indicates that the grabbable cannot move and stays completely in place. Check it for elements that do not move (like handrails).
 
-![ezgif-6-5d2d16c23678](https://user-images.githubusercontent.com/4976810/86817570-7be4d880-c085-11ea-98b8-e0b776a4cefd.gif)
-
 ## Snapping behaviours
 
 Some behaviours can be specific per `SnapPoint` and are defined there.
