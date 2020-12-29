@@ -36,7 +36,7 @@ Indicates that the grabbable cannot move and stays completely in place. Check it
 
 Some behaviours can be specific per `SnapPoint` and are defined there.
 
-### naps Back
+### Snaps Back
 If checked the hand moves to the snapping point, grabs and then moves back to its tracked position.
 Unchecked the hand stays in the snap position after grabbing, it might be offset from the tracked one.
 
