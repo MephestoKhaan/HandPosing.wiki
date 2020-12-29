@@ -126,9 +126,6 @@ Use the arrows to indicate how much of the side of the rectangle is actually a v
 
 # Common options
 
-### Hand Can Invert
-If *true* the hand can also grab the volume rotated 180 degrees (respect the axis from the grip to the cylinder centre). This works specially well for grabs *along* the surface of the cylinder like when grabbing a bottle, not so much (at the moment) for grabbing edges.
-
 ### Max Distance
 This indicates the maximum distance in meters at which the score of a pose will drop to 0 (and hence not be pick). 
 If an object requires a single pose, for example grabbing a sword *always* by the handle. The distance could be bigger than the sword itself so when grabbing it from the blade the hand always moves to the handle.
